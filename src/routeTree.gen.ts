@@ -22,6 +22,7 @@ import { Route as ViverBosqueRouteImport } from './routes/viver-bosque'
 import { Route as ViverEssencialRouteImport } from './routes/viver-essencial'
 import { Route as ViverHypeRouteImport } from './routes/viver-hype'
 import { Route as ObrigadoAtlanticoRouteImport } from './routes/obrigado/atlantico'
+import { Route as ObrigadoMoreNaPraiaRouteImport } from './routes/obrigado/more-na-praia'
 import { Route as ObrigadoVibeCumbucoRouteImport } from './routes/obrigado/vibe-cumbuco'
 import { Route as ObrigadoVistaCoqueiralRouteImport } from './routes/obrigado/vista-coqueiral'
 import { Route as ObrigadoVistaCosteiraRouteImport } from './routes/obrigado/vista-costeira'
@@ -97,6 +98,11 @@ const ObrigadoAtlanticoRoute = ObrigadoAtlanticoRouteImport.update({
   path: '/obrigado/atlantico',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ObrigadoMoreNaPraiaRoute = ObrigadoMoreNaPraiaRouteImport.update({
+  id: '/obrigado/more-na-praia',
+  path: '/obrigado/more-na-praia',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ObrigadoVibeCumbucoRoute = ObrigadoVibeCumbucoRouteImport.update({
   id: '/obrigado/vibe-cumbuco',
   path: '/obrigado/vibe-cumbuco',
@@ -157,6 +163,7 @@ export interface FileRoutesByFullPath {
   '/viver-essencial': typeof ViverEssencialRoute
   '/viver-hype': typeof ViverHypeRoute
   '/obrigado/atlantico': typeof ObrigadoAtlanticoRoute
+  '/obrigado/more-na-praia': typeof ObrigadoMoreNaPraiaRoute
   '/obrigado/vibe-cumbuco': typeof ObrigadoVibeCumbucoRoute
   '/obrigado/vista-coqueiral': typeof ObrigadoVistaCoqueiralRoute
   '/obrigado/vista-costeira': typeof ObrigadoVistaCosteiraRoute
@@ -181,6 +188,7 @@ export interface FileRoutesByTo {
   '/viver-essencial': typeof ViverEssencialRoute
   '/viver-hype': typeof ViverHypeRoute
   '/obrigado/atlantico': typeof ObrigadoAtlanticoRoute
+  '/obrigado/more-na-praia': typeof ObrigadoMoreNaPraiaRoute
   '/obrigado/vibe-cumbuco': typeof ObrigadoVibeCumbucoRoute
   '/obrigado/vista-coqueiral': typeof ObrigadoVistaCoqueiralRoute
   '/obrigado/vista-costeira': typeof ObrigadoVistaCosteiraRoute
@@ -206,6 +214,7 @@ export interface FileRoutesById {
   '/viver-essencial': typeof ViverEssencialRoute
   '/viver-hype': typeof ViverHypeRoute
   '/obrigado/atlantico': typeof ObrigadoAtlanticoRoute
+  '/obrigado/more-na-praia': typeof ObrigadoMoreNaPraiaRoute
   '/obrigado/vibe-cumbuco': typeof ObrigadoVibeCumbucoRoute
   '/obrigado/vista-coqueiral': typeof ObrigadoVistaCoqueiralRoute
   '/obrigado/vista-costeira': typeof ObrigadoVistaCosteiraRoute
@@ -232,6 +241,7 @@ export interface FileRouteTypes {
     | '/viver-essencial'
     | '/viver-hype'
     | '/obrigado/atlantico'
+    | '/obrigado/more-na-praia'
     | '/obrigado/vibe-cumbuco'
     | '/obrigado/vista-coqueiral'
     | '/obrigado/vista-costeira'
@@ -256,6 +266,7 @@ export interface FileRouteTypes {
     | '/viver-essencial'
     | '/viver-hype'
     | '/obrigado/atlantico'
+    | '/obrigado/more-na-praia'
     | '/obrigado/vibe-cumbuco'
     | '/obrigado/vista-coqueiral'
     | '/obrigado/vista-costeira'
@@ -280,6 +291,7 @@ export interface FileRouteTypes {
     | '/viver-essencial'
     | '/viver-hype'
     | '/obrigado/atlantico'
+    | '/obrigado/more-na-praia'
     | '/obrigado/vibe-cumbuco'
     | '/obrigado/vista-coqueiral'
     | '/obrigado/vista-costeira'
@@ -305,6 +317,7 @@ export interface RootRouteChildren {
   ViverEssencialRoute: typeof ViverEssencialRoute
   ViverHypeRoute: typeof ViverHypeRoute
   ObrigadoAtlanticoRoute: typeof ObrigadoAtlanticoRoute
+  ObrigadoMoreNaPraiaRoute: typeof ObrigadoMoreNaPraiaRoute
   ObrigadoVibeCumbucoRoute: typeof ObrigadoVibeCumbucoRoute
   ObrigadoVistaCoqueiralRoute: typeof ObrigadoVistaCoqueiralRoute
   ObrigadoVistaCosteiraRoute: typeof ObrigadoVistaCosteiraRoute
@@ -409,6 +422,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ObrigadoAtlanticoRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/obrigado/more-na-praia': {
+      id: '/obrigado/more-na-praia'
+      path: '/obrigado/more-na-praia'
+      fullPath: '/obrigado/more-na-praia'
+      preLoaderRoute: typeof ObrigadoMoreNaPraiaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/obrigado/vibe-cumbuco': {
       id: '/obrigado/vibe-cumbuco'
       path: '/obrigado/vibe-cumbuco'
@@ -489,6 +509,7 @@ const rootRouteChildren: RootRouteChildren = {
   ViverEssencialRoute: ViverEssencialRoute,
   ViverHypeRoute: ViverHypeRoute,
   ObrigadoAtlanticoRoute: ObrigadoAtlanticoRoute,
+  ObrigadoMoreNaPraiaRoute: ObrigadoMoreNaPraiaRoute,
   ObrigadoVibeCumbucoRoute: ObrigadoVibeCumbucoRoute,
   ObrigadoVistaCoqueiralRoute: ObrigadoVistaCoqueiralRoute,
   ObrigadoVistaCosteiraRoute: ObrigadoVistaCosteiraRoute,

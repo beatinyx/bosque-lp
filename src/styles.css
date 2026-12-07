@@ -440,6 +440,20 @@
   font-family: var(--font-sans);
 }
 
+/*
+ * Tema da página de obrigado da "More na praia". A LP em si não usa tema: ela é
+ * CSS puro, isolado em `.lp-more-na-praia` (ver more-na-praia.css). Aqui o
+ * `brand` é o verde em que o hero da LP termina (#00512a), para a lavagem do
+ * véu sobre a foto da praia puxar para a mesma cor.
+ */
+.theme-more-na-praia {
+  --font-sans: "Montserrat", system-ui, -apple-system, sans-serif;
+
+  --color-brand: #00512a;
+
+  font-family: var(--font-sans);
+}
+
 :root {
   --radius: 0.625rem;
   --background: oklch(1 0 0);

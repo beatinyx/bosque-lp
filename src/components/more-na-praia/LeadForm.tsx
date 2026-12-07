@@ -5,7 +5,8 @@ import { bindRdUtmFields } from "../../lib/rd-utm";
 /*
  * Formulário do RD Station da LP "More na praia" — o mesmo id que a página
  * original (projeto cozy-coder-s-corner no Lovable) já usava, então os leads
- * continuam caindo no mesmo formulário.
+ * continuam caindo no mesmo formulário. O redirect para /obrigado/more-na-praia
+ * não mora aqui: é configurado no painel do RD, como nas outras LPs.
  */
 const RD_FORM_ID = "praia-do-futuro-1778311fd354e98c6751";
 const RD_TOKEN = "UA-169812363-1";
