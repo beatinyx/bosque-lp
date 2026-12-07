@@ -25,19 +25,30 @@ import {
  * Só entram aqui os renders oficiais de Messejana. Os outros arquivos em
  * /public/images saíram do folder e alguns são perspectivas reaproveitadas de
  * outros produtos da Victa, então não servem para mostrar este empreendimento.
+ *
+ * Em dez/2026 chegou uma rodada nova de renders (R02–R05): piscina, quadra,
+ * playground, pet place, redário e espaço de jogos foram substituídos, e
+ * entraram a vista aérea do lazer, o espaço fitness (ao ar livre — a academia
+ * coberta continua, aparece na aérea), o bicicletário e a vista da varanda.
+ * Churrasqueira, salão de festas, academia, luau e yoga não tiveram revisão e
+ * seguem com o render anterior.
  */
 const GALLERY: Array<{ label: string; file: string }> = [
+  { label: "Vista aérea do lazer", file: "aerea-lazer.webp" },
   { label: "Piscina", file: "piscina.webp" },
   { label: "Churrasqueiras", file: "churrasqueira.webp" },
   { label: "Salão de festas", file: "salao-de-festas.webp" },
   { label: "Academia", file: "academia.webp" },
+  { label: "Espaço fitness", file: "espaco-fitness.webp" },
   { label: "Quadra esportiva", file: "quadra.webp" },
   { label: "Playground", file: "playground.webp" },
   { label: "Pet place", file: "pet-place.webp" },
   { label: "Redário", file: "redario.webp" },
   { label: "Espaço luau", file: "luau.webp" },
   { label: "Yoga e pista de cooper", file: "yoga-cooper.webp" },
-  { label: "Espaço de convivência", file: "espaco-jogos.webp" },
+  { label: "Espaço de jogos", file: "espaco-jogos.webp" },
+  { label: "Bicicletário", file: "bicicletario.webp" },
+  { label: "Vista da varanda", file: "vista-varanda.webp" },
 ];
 
 /**
