@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AtlanticoRouteImport } from './routes/atlantico'
+import { Route as MoreNaPraiaRouteImport } from './routes/more-na-praia'
 import { Route as VibeCumbucoRouteImport } from './routes/vibe-cumbuco'
 import { Route as VistaCoqueiralRouteImport } from './routes/vista-coqueiral'
 import { Route as VistaCosteiraRouteImport } from './routes/vista-costeira'
@@ -39,6 +40,11 @@ const IndexRoute = IndexRouteImport.update({
 const AtlanticoRoute = AtlanticoRouteImport.update({
   id: '/atlantico',
   path: '/atlantico',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MoreNaPraiaRoute = MoreNaPraiaRouteImport.update({
+  id: '/more-na-praia',
+  path: '/more-na-praia',
   getParentRoute: () => rootRouteImport,
 } as any)
 const VibeCumbucoRoute = VibeCumbucoRouteImport.update({
@@ -140,6 +146,7 @@ const ObrigadoViverHypeRoute = ObrigadoViverHypeRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/atlantico': typeof AtlanticoRoute
+  '/more-na-praia': typeof MoreNaPraiaRoute
   '/vibe-cumbuco': typeof VibeCumbucoRoute
   '/vista-coqueiral': typeof VistaCoqueiralRoute
   '/vista-costeira': typeof VistaCosteiraRoute
@@ -163,6 +170,7 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/atlantico': typeof AtlanticoRoute
+  '/more-na-praia': typeof MoreNaPraiaRoute
   '/vibe-cumbuco': typeof VibeCumbucoRoute
   '/vista-coqueiral': typeof VistaCoqueiralRoute
   '/vista-costeira': typeof VistaCosteiraRoute
@@ -187,6 +195,7 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/atlantico': typeof AtlanticoRoute
+  '/more-na-praia': typeof MoreNaPraiaRoute
   '/vibe-cumbuco': typeof VibeCumbucoRoute
   '/vista-coqueiral': typeof VistaCoqueiralRoute
   '/vista-costeira': typeof VistaCosteiraRoute
@@ -212,6 +221,7 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/atlantico'
+    | '/more-na-praia'
     | '/vibe-cumbuco'
     | '/vista-coqueiral'
     | '/vista-costeira'
@@ -235,6 +245,7 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/atlantico'
+    | '/more-na-praia'
     | '/vibe-cumbuco'
     | '/vista-coqueiral'
     | '/vista-costeira'
@@ -258,6 +269,7 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/atlantico'
+    | '/more-na-praia'
     | '/vibe-cumbuco'
     | '/vista-coqueiral'
     | '/vista-costeira'
@@ -282,6 +294,7 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AtlanticoRoute: typeof AtlanticoRoute
+  MoreNaPraiaRoute: typeof MoreNaPraiaRoute
   VibeCumbucoRoute: typeof VibeCumbucoRoute
   VistaCoqueiralRoute: typeof VistaCoqueiralRoute
   VistaCosteiraRoute: typeof VistaCosteiraRoute
@@ -317,6 +330,13 @@ declare module '@tanstack/react-router' {
       path: '/atlantico'
       fullPath: '/atlantico'
       preLoaderRoute: typeof AtlanticoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/more-na-praia': {
+      id: '/more-na-praia'
+      path: '/more-na-praia'
+      fullPath: '/more-na-praia'
+      preLoaderRoute: typeof MoreNaPraiaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/vibe-cumbuco': {
@@ -458,6 +478,7 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AtlanticoRoute: AtlanticoRoute,
+  MoreNaPraiaRoute: MoreNaPraiaRoute,
   VibeCumbucoRoute: VibeCumbucoRoute,
   VistaCoqueiralRoute: VistaCoqueiralRoute,
   VistaCosteiraRoute: VistaCosteiraRoute,
