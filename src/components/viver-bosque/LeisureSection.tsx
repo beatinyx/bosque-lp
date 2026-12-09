@@ -29,9 +29,13 @@ import {
  * Em dez/2026 chegou uma rodada nova de renders (R02–R05): piscina, quadra,
  * playground, pet place, redário e espaço de jogos foram substituídos, e
  * entraram a vista aérea do lazer, o espaço fitness (ao ar livre — a academia
- * coberta continua, aparece na aérea), o bicicletário e a vista da varanda.
- * Churrasqueira, salão de festas, academia, luau e yoga não tiveram revisão e
- * seguem com o render anterior.
+ * coberta continua, aparece na aérea) e a vista da varanda. Churrasqueira,
+ * salão de festas, academia e luau não tiveram revisão e seguem com o render
+ * anterior.
+ *
+ * Saíram a pedido do cliente o render de yoga e pista de cooper e o do
+ * bicicletário. O bicicletário aparece ao fundo do render do espaço de jogos,
+ * por isso a legenda dele cita os dois.
  */
 const GALLERY: Array<{ label: string; file: string }> = [
   { label: "Vista aérea do lazer", file: "aerea-lazer.webp" },
@@ -45,9 +49,7 @@ const GALLERY: Array<{ label: string; file: string }> = [
   { label: "Pet place", file: "pet-place.webp" },
   { label: "Redário", file: "redario.webp" },
   { label: "Espaço luau", file: "luau.webp" },
-  { label: "Yoga e pista de cooper", file: "yoga-cooper.webp" },
-  { label: "Espaço de jogos", file: "espaco-jogos.webp" },
-  { label: "Bicicletário", file: "bicicletario.webp" },
+  { label: "Espaço de jogos + bicicletário", file: "espaco-jogos.webp" },
   { label: "Vista da varanda", file: "vista-varanda.webp" },
 ];
 

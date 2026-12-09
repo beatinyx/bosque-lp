@@ -103,17 +103,22 @@ Messejana (a ordem segue o array `GALLERY` em
 
 `aerea-lazer` · `piscina` · `churrasqueira` · `salao-de-festas` · `academia` ·
 `espaco-fitness` · `quadra` · `playground` · `pet-place` · `redario` · `luau` ·
-`yoga-cooper` · `espaco-jogos` · `bicicletario` · `vista-varanda`
+`espaco-jogos` · `vista-varanda`
 
 **Rodada de renders de dez/2026** (R02–R05, originais em
 `assets-originais/viver-bosque/renders-dez-2026/`): `piscina`, `quadra`,
 `playground`, `pet-place`, `redario` e `espaco-jogos` foram regravados por cima
 com a versão nova (a anterior fica no histórico do git), e entraram
 `aerea-lazer`, `espaco-fitness` (fitness ao ar livre — a academia coberta
-continua no projeto, aparece na aérea), `bicicletario` e `vista-varanda`.
-`churrasqueira`, `salao-de-festas`, `academia`, `luau` e `yoga-cooper` não
-tiveram revisão nessa rodada e seguem com o render anterior. Todos em webp q82,
-1400 de largura (o bicicletário é vertical: 1400 de altura, q80).
+continua no projeto, aparece na aérea) e `vista-varanda`.
+`churrasqueira`, `salao-de-festas`, `academia` e `luau` não tiveram revisão
+nessa rodada e seguem com o render anterior. Todos em webp q82, 1400 de largura.
+
+Depois, a pedido do cliente, saíram do carrossel o render de yoga e pista de
+cooper (`yoga-cooper`) e o do bicicletário (vertical, `BIKE-R03`). O
+bicicletário aparece ao fundo do render do espaço de jogos, que passou a ter a
+legenda "Espaço de jogos + bicicletário". Originais em
+`assets-originais/viver-bosque/` (`yoga-cooper.jpg`) e em `renders-dez-2026/`.
 
 **Dobra 4 — condições:** `sala-de-estar.webp` no card, e `folhas-poster.webp`
 como poster do vídeo de fundo. O vídeo em si é `/public/video/viver-bosque/folhas.mp4`:
