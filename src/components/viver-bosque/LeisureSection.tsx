@@ -26,29 +26,23 @@ import {
  * /public/images saíram do folder e alguns são perspectivas reaproveitadas de
  * outros produtos da Victa, então não servem para mostrar este empreendimento.
  *
- * Em dez/2026 chegou uma rodada nova de renders (R02–R05): piscina, quadra,
- * playground, pet place, redário e espaço de jogos foram substituídos, e
- * entraram a vista aérea do lazer, o espaço fitness (ao ar livre — a academia
- * coberta continua, aparece na aérea) e a vista da varanda. Churrasqueira,
- * salão de festas, academia e luau não tiveram revisão e seguem com o render
- * anterior.
+ * Desde dez/2026 o carrossel usa só os renders da pasta de revisão do cliente
+ * ("FINAIS EM ALTA - REVISÃO", R02–R05). Os renders anteriores — inclusive
+ * churrasqueira, salão de festas, academia, luau e yoga/cooper, que não
+ * tiveram versão nova — foram para a pasta OLD e saíram da página.
  *
- * Saíram a pedido do cliente o render de yoga e pista de cooper e o do
- * bicicletário. O bicicletário aparece ao fundo do render do espaço de jogos,
- * por isso a legenda dele cita os dois.
+ * Da pasta de revisão, ficaram de fora a pedido do cliente o bicicletário (ele
+ * aparece ao fundo do render do espaço de jogos, por isso a legenda dele cita
+ * os dois) e a foto de drone do bairro, que é de localização e não de lazer.
  */
 const GALLERY: Array<{ label: string; file: string }> = [
   { label: "Vista aérea do lazer", file: "aerea-lazer.webp" },
   { label: "Piscina", file: "piscina.webp" },
-  { label: "Churrasqueiras", file: "churrasqueira.webp" },
-  { label: "Salão de festas", file: "salao-de-festas.webp" },
-  { label: "Academia", file: "academia.webp" },
   { label: "Espaço fitness", file: "espaco-fitness.webp" },
   { label: "Quadra esportiva", file: "quadra.webp" },
   { label: "Playground", file: "playground.webp" },
   { label: "Pet place", file: "pet-place.webp" },
   { label: "Redário", file: "redario.webp" },
-  { label: "Espaço luau", file: "luau.webp" },
   { label: "Espaço de jogos + bicicletário", file: "espaco-jogos.webp" },
   { label: "Vista da varanda", file: "vista-varanda.webp" },
 ];
