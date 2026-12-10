@@ -101,24 +101,21 @@ e mancha orgânica sobre o verde da marca). O carrossel usa só renders oficiais
 Messejana (a ordem segue o array `GALLERY` em
 `src/components/site/LeisureSection.tsx`):
 
-`aerea-lazer` · `piscina` · `churrasqueira` · `salao-de-festas` · `academia` ·
-`espaco-fitness` · `quadra` · `playground` · `pet-place` · `redario` · `luau` ·
-`espaco-jogos` · `vista-varanda`
+`aerea-lazer` · `piscina` · `espaco-fitness` · `quadra` · `playground` ·
+`pet-place` · `redario` · `espaco-jogos` · `vista-varanda`
 
-**Rodada de renders de dez/2026** (R02–R05, originais em
-`assets-originais/viver-bosque/renders-dez-2026/`): `piscina`, `quadra`,
-`playground`, `pet-place`, `redario` e `espaco-jogos` foram regravados por cima
-com a versão nova (a anterior fica no histórico do git), e entraram
-`aerea-lazer`, `espaco-fitness` (fitness ao ar livre — a academia coberta
-continua no projeto, aparece na aérea) e `vista-varanda`.
-`churrasqueira`, `salao-de-festas`, `academia` e `luau` não tiveram revisão
-nessa rodada e seguem com o render anterior. Todos em webp q82, 1400 de largura.
+**Só a pasta de revisão do cliente** (dez/2026): o carrossel usa apenas os
+renders de `Y:\ATIVOS\VICTA (VCT)\ATIVOS\22_VIVER BOSQUE\01_INSUMOS\03_PERSPECTIVAS\FINAIS EM ALTA\FINAIS EM ALTA - REVISÃO`
+(R02–R05; cópia dos originais em `assets-originais/viver-bosque/renders-dez-2026/`).
+Todos em webp q82, 1400 de largura. Os renders anteriores foram para a pasta
+`OLD` do cliente e saíram da página — inclusive `churrasqueira`,
+`salao-de-festas`, `academia`, `luau` e `yoga-cooper`, que não tiveram
+versão nova (seguem no histórico do git e em `assets-originais/viver-bosque/`).
 
-Depois, a pedido do cliente, saíram do carrossel o render de yoga e pista de
-cooper (`yoga-cooper`) e o do bicicletário (vertical, `BIKE-R03`). O
-bicicletário aparece ao fundo do render do espaço de jogos, que passou a ter a
-legenda "Espaço de jogos + bicicletário". Originais em
-`assets-originais/viver-bosque/` (`yoga-cooper.jpg`) e em `renders-dez-2026/`.
+Da pasta de revisão ficaram de fora o bicicletário (`BIKE-R03`, retirado a
+pedido do cliente — ele aparece ao fundo do render do espaço de jogos, que tem
+a legenda "Espaço de jogos + bicicletário") e a foto de drone (`DRONE-R04`),
+que é de localização e não de lazer.
 
 **Dobra 4 — condições:** `sala-de-estar.webp` no card, e `folhas-poster.webp`
 como poster do vídeo de fundo. O vídeo em si é `/public/video/viver-bosque/folhas.mp4`:
